@@ -1,1 +1,2 @@
-.
+En lo que consiste este proyecto es en la implementación de un IDE para un pseudo lenguaje denominado C!, este es un editor de código donde la sintaxis del seudocódigo deriva de C, el editor deberá validar y verificar los distintos errores sintácticos y semánticos que se puedan presentar, si esto sucede se deberá detener la ejecución. El seudo lenguaje soportara ciertos tipos de datos específicos, como por ejemplo int, long, char y float.
+Adicionalmente se deberá proveer una interfaz donde se pueda visualizar el estado de la memoria en ejecución, por otro lado se requiere visualizar las salidas por parte del sistema y consecutivamente se requiere ver todo lo que sucede internamente en relación con el servidor de memoria.
