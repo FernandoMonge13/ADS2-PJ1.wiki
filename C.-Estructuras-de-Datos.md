@@ -4,7 +4,9 @@ En este caso cada nodo tiene un único enlace al siguiente nodo de la lista, est
 
 * Ejemplo:
 
-`
+
+``
+
 
 int List::insert(std::string N, std::string name, std::string type, std::string _size) {
 
@@ -45,4 +47,4 @@ void List::remove(std::string name) {
 
     }
 
-}`
+}
