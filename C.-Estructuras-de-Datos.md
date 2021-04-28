@@ -8,43 +8,43 @@ En este caso cada nodo tiene un único enlace al siguiente nodo de la lista, est
 ``
 
 
-int List::insert(std::string N, std::string name, std::string type, std::string _size) {
+    int List::insert(std::string N, std::string name, std::string type, std::string _size) {
 
 
-    temporal =  new Node;
-    temporal->setName(name);
-    temporal->setN(stoi(N));
-    temporal->setType(type);
+        temporal =  new Node;
+        temporal->setName(name);
+        temporal->setN(stoi(N));
+        temporal->setType(type);
 
 
-    if (flag){
-        head = temporal;
-        tail = temporal;
-        temporal->setNext(nullptr);
-        flag = false;
-        return tail->getN();
-    }else{
-        tail->setNext(temporal);
-        tail = temporal;
-        return tail->getN();
-    }
-}
-
-void List::remove(std::string name) {
-
-    temporal = head;
-    Node* prev;
-
-    while (temporal->getNext() != nullptr && temporal->getName() != name){
-
-        prev = temporal;
-        temporal = temporal->getNext();
-    }
-    if (temporal->getName() == name){
-        prev->setNext(temporal->getNext());
-        delete temporal;
-    }else if (temporal->getNext() == nullptr){
-
+        if (flag){
+            head = temporal;
+            tail = temporal;
+            temporal->setNext(nullptr);
+            flag = false;
+            return tail->getN();
+        }else{
+            tail->setNext(temporal);
+            tail = temporal;
+            return tail->getN();
+        }
     }
 
-}
+    void List::remove(std::string name) {
+
+        temporal = head;
+        Node* prev;
+
+        while (temporal->getNext() != nullptr && temporal->getName() != name){
+
+            prev = temporal;
+            temporal = temporal->getNext();
+        }
+        if (temporal->getName() == name){
+            prev->setNext(temporal->getNext());
+            delete temporal;
+        }else if (temporal->getNext() == nullptr){
+
+        }
+
+    }
