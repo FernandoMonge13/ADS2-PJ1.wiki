@@ -1,6 +1,6 @@
 ### Intérprete de Texto
 
-La clase _Syntax_ es la encargada de llevar a cabo la interpretación del texto mediante el uso de métodos que indetifican si en una línea de código se tiene una declaración,definición, print ó llamada de a método. Y a partir de la información obtenida se asigna un tipo de _instruction_ que sirve para identificar el protocolo que se debe llevar a cabo con ese conjunto de datos en específico. A continuación se muestra la lista de métodos que dan soporte en dicha tarea.
+La clase _Syntax_ es la encargada de llevar a cabo la interpretación del texto mediante el uso de métodos que indetifican si en una línea de código se tiene una declaración,definición, print ó llamada de a método. Y a partir de la información obtenida se asigna un tipo de _instruction_ que sirve para identificar el protocolo que se debe llevar a cabo con ese conjunto de datos en específico. A continuación se muestra la lista de métodos que dan soporte en dicha tarea:
 
     class Syntax {
 
@@ -25,7 +25,7 @@ La clase _Syntax_ es la encargada de llevar a cabo la interpretación del texto 
     }
 
 
-Ahora bien, el método de _analyze_, es el que ejecuta de forma organizada los métodos anteriores dentro de un ciclo _while_ en el que con cada ejecución se realiza la lectura de una línea de código, además de validar diferentes errores de sintaxis. El ciclo _while_ se ejecuta hasta que se haya recorrido todo el texto o se encuentre un error de sintaxis que activará el flag de _fatal_error_. A continuación se muestra un segmento del ciclo
+Ahora bien, el método de _analyze_, es el que ejecuta de forma organizada los métodos anteriores dentro de un ciclo _while_ en el que con cada ejecución se realiza la lectura de una línea de código, además de validar diferentes errores de sintaxis. El ciclo _while_ se ejecuta hasta que se haya recorrido todo el texto o se encuentre un error de sintaxis que activará el flag de _fatal_error_. A continuación se muestra un segmento del ciclo:
 
     void Syntax::analyze(std::string text, TextView* _stdout_) {
     
