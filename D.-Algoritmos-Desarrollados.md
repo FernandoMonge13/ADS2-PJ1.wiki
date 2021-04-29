@@ -22,5 +22,4 @@ La clase _Syntax_ es la encargada de llevar a cabo la interpretación del texto 
         public:
             void analyze(std::string text, TextView* _stdout_);
             Syntax();
-     
     }
