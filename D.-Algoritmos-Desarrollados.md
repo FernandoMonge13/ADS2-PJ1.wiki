@@ -27,7 +27,7 @@ La clase _Syntax_ es la encargada de llevar a cabo la interpretación del texto 
 
 Ahora bien, el método de _analyze_, es el que ejecuta de forma organizada los métodos anteriores dentro de un ciclo _while_ en el que con cada ejecución se realiza la lectura de una línea de código, además de validar diferentes errores de sintaxis. El ciclo _while_ se ejecuta hasta que se haya recorrido todo el texto o se encuentre un error de sintaxis que activará el flag de _fatal_error_. A continuación se muestra un segmento del ciclo
 
-void Syntax::analyze(std::string text, TextView* _stdout_) {
+    void Syntax::analyze(std::string text, TextView* _stdout_) {
     
         fatal_error = false;
         std::string instruction;
