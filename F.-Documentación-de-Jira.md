@@ -1,1 +1,1 @@
-Link al proyecto en Jira: https://prefieroassure.atlassian.net/jira/software/c/projects/PD/issues/
+Link al proyecto en Jira: Proyecto1-Datos2 - Issues - Jira (atlassian.net)
