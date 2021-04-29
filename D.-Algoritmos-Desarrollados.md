@@ -35,10 +35,9 @@ Ahora bien, el método de _analyze_, es el que ejecuta de forma organizada los m
         std::string label;
         std::string value;
         std::string type;
-        std::cout << "" << std::endl;
-        std::cout << "Proceso de interpretación:" << std::endl;
+
         while (!text.empty() && !fatal_error){
-            // print case
+
             to_print = identify_print(&text, _stdout_);
             if (to_print != "error") {
                 if (to_print != "printed") {
@@ -50,16 +49,13 @@ Ahora bien, el método de _analyze_, es el que ejecuta de forma organizada los m
                 type = identify_type(&text);
                 label = identify_label(&text);
                 instruction = identify_instruction(&text, type);
-    
                 if (instruction != "declaration" && !fatal_error) {
                     if (Only_1_Value(text)) {
                         value = identify_value(&text);
-                        // verificar type y value compatibles
                     }
                     else{
                         value = identify_operation(&text);
                     }
-                    std::cout << "value = " + value << std::endl;
                 }
                 client.construction(type, label, value, instruction,instruction, this->getSize(type));
                 client.start();
@@ -67,8 +63,6 @@ Ahora bien, el método de _analyze_, es el que ejecuta de forma organizada los m
     
         }
         if (fatal_error){
-            spdlog::error("Fatal Error: canceled analisys ");
-            //std::cout << "Fatal Error: the interpret process have to stop" << std::endl;
+            spdlog::error("Fatal Error: analisys canceled");
         }
-        std::cout << "----------------" << std::endl;
     }
