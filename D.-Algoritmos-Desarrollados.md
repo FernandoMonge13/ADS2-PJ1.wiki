@@ -11,10 +11,10 @@ La clase _Syntax_ es la encargada de llevar a cabo la interpretación del texto 
 
     class Syntax {
 
-    private:
-        bool fatal_error;
-        void ignore_spaces(std::string* _text);
-        std::string identify_print(std::string* _text, TextView* _stdout);
+        private:
+            bool fatal_error;
+            void ignore_spaces(std::string* _text);    
+            std::string identify_print(std::string* _text, TextView* _stdout);
         std::string identify_type(std::string* _string);
         std::string identify_label(std::string* _string);
         std::string identify_value(std::string* _text);
