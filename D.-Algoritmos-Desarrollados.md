@@ -1,6 +1,6 @@
 ### Intérprete de Texto
 
-La clase _Syntax_ es la encargada de llevar a cabo la interpretación del texto mediante el uso métodos privados que indetifican si en una línea de código se tiene una declaración,definición, print ó llamada de a método. Y a partir de la información obtenida se asigna un . A continuación se muestra la lista de métodos que dan soporte en dicha tarea.
+La clase _Syntax_ es la encargada de llevar a cabo la interpretación del texto mediante el uso de métodos que indetifican si en una línea de código se tiene una declaración,definición, print ó llamada de a método. Y a partir de la información obtenida se asigna un . A continuación se muestra la lista de métodos que dan soporte en dicha tarea.
 
     class Syntax {
 
