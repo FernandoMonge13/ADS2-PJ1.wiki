@@ -1,7 +1,7 @@
 ***
 
 ## Tecnológico de Costa Rica
-### I-C!
+### Let’s play!
 ### Profesor
 ### Luis Diego Noguera Mena
 ### Estudiantes
